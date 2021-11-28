@@ -12,6 +12,7 @@ The game will allow the user to walk through the maze (the user can only see par
 ![](https://raw.githubusercontent.com/amoxicillin-v2/cse-230/dev-yiz/doc/SimpleMaze.drawio.svg)
 
 
+
 # Appendix
 
 
