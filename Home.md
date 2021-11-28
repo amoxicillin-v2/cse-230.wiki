@@ -13,21 +13,31 @@ The game will allow the user to walk through the maze (the user can only see par
 
 Our project will have about 8 key components: Menu, GameLevel, LevelGen, Character, iBlock, Config, Input and Printer.
 
-Menu is the component which will allow users to begin the game.
+Menu is the component which will allow the users to begin the game.
 
-GameLevel component will allow users to select the level of the game (for example, easy, medium or hard)
+GameLevel component will allow the users to select the level of the game (for example, easy, medium or hard)
 
 LevelGen component should generate a random maze according to the game level selected by users.
 
-Character component represents the game character controlled by users, it will have health, position and fov these kind of information, and it can move
+Character component represents the game character controlled by the users, it will have health, position and fov these kind of information, and it can move
 
-iBlock components are the blocks in the maze, some of them may be empty, some of them may have monster within, and there will always be one goal block in the maze, once users reach it, they win.
+iBlock components are the blocks in the maze, some of them may be empty, some of them may have monster within, and there will always be one goal block in the maze, once the users reach it, they win.
 
 Config component will try to read the whole structure of the maze from a file.
 
-Input component is responsible for reading users' input and passing information to other components.
+Input component is responsible for reading the users' input and passing information to other components.
 
-Printer component will try to print necessary information to users, such as the state of the game character, the visible maze map.
+Printer component will try to print necessary information to the users, such as the state of the game character, the visible maze map.
+
+## Challenges
+
+Currently we have three main challenges in our project.
+
+First, how should we implement the Config component so that it can load a maze from a file? We plan to use Json structure to solve it, and we are still searching for a proper library of Haskell.
+
+Second, what kind of information should we print so that the users could have a great game experience? After discussion, we plan to only print 3x3 blocks, which centered at the game character's location, so that the users won't get a full map of the maze, just like a real maze, you can only see the blocks around you.
+
+The last challenge is how to implement the LevelGen component, it is not easy to randomly generate a valid maze, if you just randomly set the walls and blocks, the users may get an invalid maze which they can never find a way to the goal. For this challenge we are still trying to find a proper solution.
 
 # Appendix
 
