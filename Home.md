@@ -11,7 +11,7 @@ The game will allow the user to walk through the maze (the user can only see par
 
 ![](https://raw.githubusercontent.com/amoxicillin-v2/cse-230/dev-yiz/doc/SimpleMaze.drawio.svg)
 
-Our project will have about 8 key components: Menu, GameLevel, LevelGen, Character, iBlock, Config, Input and Printer.
+Our project will have about 9 key components: Menu, GameLevel, LevelGen, Character, iBlock, Config, Input, Printer and Logger.
 
 Menu is the component which will allow the users to begin the game.
 
@@ -29,6 +29,8 @@ Input component is responsible for reading the users' input and passing informat
 
 Printer component will try to print necessary information to the users, such as the state of the game character, the visible maze map.
 
+Logger component will store the logs of our project.
+
 ## Challenges
 
 Currently we have three main challenges in our project.
@@ -38,6 +40,10 @@ First, how should we implement the Config component so that it can load a maze f
 Second, what kind of information should we print so that the users could have a great game experience? After discussion, we plan to only print 3x3 blocks, which centered at the game character's location, so that the users won't get a full map of the maze, just like a real maze, you can only see the blocks around you.
 
 The last challenge is how to implement the LevelGen component, it is not easy to randomly generate a valid maze, if you just randomly set the walls and blocks, the users may get an invalid maze which they can never find a way to the goal. For this challenge we are still trying to find a proper solution.
+
+## Plan
+
+We think we can finish most of the components in our project and make it work well, and if time is limited, we may remove the LevelGen and Logger components in our project, because we can predetermine the structure of the maze rather than truly generate a random maze. And the Logger component won't affect our project.
 
 # Appendix
 
